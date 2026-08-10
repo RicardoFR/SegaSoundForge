@@ -1,0 +1,18 @@
+#!/usr/bin/env python3
+"""Launcher: puts the repo root on sys.path so `segasound` imports without any
+install step, from any working directory. Game Makefiles call this file by
+path, the same way they already call devkitSMS' tools.
+
+    $(SEGASOUND)/bin/segasound build assets/music/theme.py --target sms -o ...
+
+Songs living in a game's repo can `from segasound... import ...` because of the
+same sys.path entry.
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+from segasound.cli import main  # noqa: E402
+
+main()

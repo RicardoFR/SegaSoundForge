@@ -1,0 +1,8 @@
+{
+  "name": "segasoundforge",
+  "version": "0.1.0",
+  "description": "Composes and tunes music and SFX for Sega Mega Drive (YM2612+SN76489) and Master System (SN76489), validating chip constraints so a model can work without hearing the result.",
+  "author": {
+    "name": "Ricardo"
+  }
+}
